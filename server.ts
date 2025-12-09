@@ -15,7 +15,8 @@ const offers = [
     category: "Eletrônicos",
     rating: 4.5,
     link: "#",
-    image: "https://via.placeholder.com/300?text=Galaxy"
+    image: "https://meu-servidor.com/imagens/galaxy.jpg"
+
   },
   {
     id: 2,
@@ -41,3 +42,4 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, () =>
   console.log(`🔥 Backend OfferForge rodando na porta ${PORT}`)
 );
+
